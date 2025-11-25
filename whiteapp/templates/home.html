@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/home.css' %}">
+
+<div class="container">
+    <h1>Welcome to Dashboard</h1>
+
+    <div class="btn-box">
+        <a href="{% url 'fullcourselist' %}" class="btn">📘 Course List</a>
+        <a href="{% url 'studentlist' %}" class="btn">🎓 Students List</a>
+        <a href="{% url 'facultylist' %}" class="btn">👨‍🏫 Faculty List</a>
+        <a href="{% url 'register' %}" class="btn btn-new">➕ New Registration</a>
+    </div>
+</div>
+
+{% endblock %}

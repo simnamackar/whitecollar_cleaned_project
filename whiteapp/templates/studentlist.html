@@ -1,0 +1,42 @@
+
+
+{% extends "base.html" %}
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style2.css' %}">
+
+<h1><U>REGISTERED STUDENTS</U></h1>
+
+{% if student %}
+<table>
+<tr>
+    <th>Name</th>
+    <th>Age</th>
+    <th>Gender</th>
+    <th>Email</th>
+    <th>Mobile</th>
+    <th>Address</th>
+    <th>Actions</th>
+</tr>
+
+{% for s in student %}
+<tr>
+    <td>{{ s.name }}</td>
+    <td>{{ s.age }}</td>
+    <td>{{ s.gender }}</td>
+    <td>{{ s.email }}</td>
+    <td>{{ s.mobile }}</td>
+    <td>{{ s.address }}</td>
+
+    <td>
+        <a href="{% url 'delete_student' s.id %}" onclick="return confirm('Are you sure?')">delete</a>
+        <a href="{% url 'edit_student' s.id %}" >edit</a>
+    </td>
+</tr>
+{% endfor %}
+</table>
+{% else %}
+<h3>No students registered yet.</h3>
+{% endif %}
+
+{% endblock %}

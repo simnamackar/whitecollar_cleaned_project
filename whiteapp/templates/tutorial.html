@@ -1,0 +1,33 @@
+
+
+
+
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+
+<link rel="stylesheet" href="{% static 'css/style1.css' %}">
+
+<div class="hero-section">
+
+    <div class="hero-text">
+        <img src="{% static 'images/images.png' %}" alt="Institute Logo" class="logo">
+
+        <h1 class="title">WHITE COLLAR COMPUTER EDUCATION</h1>
+
+        <p class="subtitle">
+            With its head office at <b>Edappally, Ernakulam</b> and a branch at <b>Pallikkara</b>,
+            we are a premier IT education network offering high-quality training and certification.
+        </p>
+
+        <a href="{% url 'login' %}">
+            <button class="join-btn">SIGN UP</button>
+        </a>
+    </div>
+
+    <div class="hero-image">
+        <img src="{% static 'images/img1.jpg' %}" alt="Institute Image" class="pic">
+    </div>
+
+</div>
+{% endblock %}

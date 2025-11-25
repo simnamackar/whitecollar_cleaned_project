@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style2.css' %}">
+<h3>Courses Available</h3>
+<table>
+    <tr>
+        <th>Course Name</th>
+        <th>Duration</th>
+        <th>Fees</th>
+        <th>Action</th>
+    </tr>
+    {% for c in course %}
+    <tr>
+        <td>{{c.course_name}}</td>
+        <td>{{c.duration}}</td>
+        <td>{{c.fees}}</td>
+        <td>
+            <a href="{%url 'join_course' student.id c.id %}">
+             <button style="background-color:green; color:white; padding:5px; cursor:pointer;">
+                    JOIN NOW
+             </button>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+    {% endblock %}

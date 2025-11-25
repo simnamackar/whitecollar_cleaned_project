@@ -1,0 +1,241 @@
+/*body*/
+/*{*/
+/*background-color:#f2f2f2;*/
+/*}*/
+
+/*h1*/
+/*{*/
+/*    color:#006400;*/
+/*    text-align:center;*/
+/*    padding:10px;*/
+/*    margin:10px auto;*/
+/*    font-size:35px;*/
+/*    }*/
+/*h2*/
+/*{*/
+
+/*    text-align: center;*/
+
+/*}*/
+/*p*/
+/*      {*/
+/*      text-align:center;*/
+/*      color:green;*/
+/*      font-size:20px;*/
+/*       }*/
+/*     h3*/
+/*     {*/
+/*     text-align:center;*/
+/*         color: #570808;*/
+/*     }*/
+/*     table*/
+/*     {*/
+/*     color:black;*/
+/*     border-collapse:collapse;*/
+/*     margin:20px auto;*/
+/*     width:70%;*/
+/*     background-color:white;*/
+/*     }*/
+/*     th,td*/
+/*     {*/
+/*     padding:5px;*/
+/*     font-size:20px;*/
+/*     border:2px solid;*/
+/*     }*/
+/*     th*/
+/*     {*/
+/*     background-color:green;*/
+/*     }*/
+/*     tr:nth-child(even)*/
+/*     {*/
+/*     background-color:#f2f2f2;*/
+/*     }*/
+/*     tr:hover*/
+/*     {*/
+/*     background-color:#DFFFD6;*/
+/*     }*/
+
+/*     .logo*/
+/*      {*/
+/*      position: absolute;*/
+/*      top: 2px;*/
+/*      right: 5px;*/
+/*      width: 150px;*/
+/*      height: 150px;*/
+/*    }*/
+/*    #button1*/
+/*    {*/
+/*    position: absolute;*/
+/*    top: 520px;*/
+/*    right: 600px;*/
+/*    cursor:pointer;*/
+/*    background-color:Green;*/
+/*    width:200px;*/
+/*    height:50px;*/
+/*    }*/
+/*    #button1:hover*/
+/*    {*/
+/*    background-color:#006400;*/
+/*    }*/
+
+/*    .register-form {*/
+/*    background-color: burlywood;*/
+/*    width:500px;*/
+/*    margin:0px auto;*/
+/*    padding:30px 40px;*/
+/*}*/
+/*    .delete-form {*/
+/*    background-color: transparent;*/
+/*    width: auto;*/
+/*    padding: 0;*/
+/*    margin: 0;*/
+/*}*/
+
+/*    label*/
+/*    {*/
+/*    display:block;*/
+/*    font-size:20px;*/
+/*    font-weight:bold;*/
+/*    margin-top:15px;*/
+/*    color: #333;*/
+/*    }*/
+/*.register-form input[type="text"],*/
+/*.register-form input[type="number"],*/
+/*.register-form input[type="email"]{*/
+
+/*    width: 100%;*/
+/*    height: 25px;*/
+/*}*/
+
+/*    .register-form textarea {*/
+/*    width:100%;*/
+/*    height:40px;*/
+/*}*/
+
+/*    input[type=submit]*/
+/*    {*/
+/*    margin:15px 120px;*/
+
+/*    background-color:green;*/
+/*    width:50%;*/
+/*    height:30px;*/
+/*    }*/
+/*    input[type=radio]*/
+/*    {*/
+/*    width:12%;*/
+/*    height:20px;*/
+/*    }*/
+/*    .pic*/
+/*    {*/
+
+/*      position: absolute;*/
+/*      top: 90px;*/
+/*      width: 500px;*/
+/*      height: 500px;*/
+/*    }*/
+
+body {
+    background-color: #f7f7f7;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main container (Form left, Image right) */
+.container {
+    background-color:white;
+    display: flex;
+    width: 90%;
+    margin: 30px auto;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Left Form Section */
+.form-section {
+
+    flex: 1;
+}
+
+h1 {
+    color: #0a572c;
+    text-align: center;
+    padding-bottom: 10px;
+    font-size: 32px;
+}
+
+/* Beautify Form */
+.register-form {
+    background-color: white;
+    width: 100%;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.15);
+}
+
+label {
+    display: block;
+    font-size: 18px;
+    margin-top: 15px;
+    color: #333;
+    font-weight: bold;
+}
+
+.register-form input[type="text"],
+.register-form input[type="number"],
+.register-form input[type="email"],
+.register-form textarea {
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #999;
+    margin-top: 5px;
+}
+
+.register-form textarea {
+    height: 70px;
+}
+
+/* Radio button styling */
+.radio-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.radio-group label {
+    font-weight: normal;
+}
+
+/* Submit button */
+input[type="submit"] {
+    width: 100%;
+    margin-top: 20px;
+    background-color: #0a572c;
+    color: white;
+    font-size: 18px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #06401e;
+}
+
+/* Right Image Section */
+.image-section {
+    flex: 1;
+    margin-top: 40px;
+
+}
+
+.image-section img {
+    width: 330px;
+    height: 400px;
+
+    border-radius: 3px;
+    object-fit: cover;
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.20);
+}

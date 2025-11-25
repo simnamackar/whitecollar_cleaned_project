@@ -1,0 +1,76 @@
+
+
+
+<!--{% load static %}-->
+<!--    <link rel="stylesheet" href="{% static 'css/style.css' %}">-->
+
+
+
+<!--<h1><u>REGISTRATION  FORM</u></h1>-->
+<!--<form method="post" class="register-form">-->
+<!--    {% csrf_token %}-->
+<!--    <label> Full Name:</label>-->
+<!--    <input type="text" name="name" placeholder="Enter your full name here." required><br>-->
+<!--    <label>Age:</label>-->
+<!--    <input type="number" name="age" placeholder="Enter your age.."><br>-->
+<!--    <label>Sex:</label>-->
+<!--    Male:<input type="radio" name="sex"value="male">-->
+<!--    Female:<input type="radio" name="sex" value="female">-->
+<!--    Transgender:<input type="radio" name="sex" value="transgender">-->
+<!--    <label>Address:</label>-->
+<!--    <textarea name="address" placeholder="Enter your residential address here..">  </textarea><br>-->
+<!--    <label>Mail id:</label>-->
+<!--    <input type="email" name="email" placeholder="abc@gmail.com">-->
+<!--    <label>Mobile:</label>-->
+<!--    <input type="number" name="mobile" placeholder="9876543210"><br>-->
+<!--    <input type="submit" value="Register">-->
+<!--</form>-->
+
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+<div class="container">
+
+    <!-- Left Side Registration Form -->
+    <div class="form-section">
+        <h1><u>REGISTRATION FORM</u></h1>
+
+        <form method="post" class="register-form">
+            {% csrf_token %}
+            <label>Full Name:</label>
+            <input type="text" name="name" placeholder="Enter your full name" required>
+
+            <label>Age:</label>
+            <input type="number" name="age" placeholder="Enter your age">
+
+            <label>Sex:</label>
+            <div class="radio-group">
+                <label><input type="radio" name="sex" value="male"> Male</label>
+                <label><input type="radio" name="sex" value="female"> Female</label>
+                <label><input type="radio" name="sex" value="transgender"> Transgender</label>
+            </div>
+
+            <label>Address:</label>
+            <textarea name="address" placeholder="Enter your address"></textarea>
+
+            <label>Email ID:</label>
+            <input type="email" name="email" placeholder="abc@gmail.com">
+
+            <label>Mobile:</label>
+            <input type="number" name="mobile" placeholder="9876543210">
+
+            <input type="submit" value="Register">
+        </form>
+    </div>
+
+    <!-- Right Side Image -->
+    <div class="image-section">
+        <img src="{% static 'images/student4.jpg' %}" alt="Registration Image">
+
+    </div>
+
+
+</div>
+{% endblock %}
+
